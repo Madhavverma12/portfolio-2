@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: var(--font-space-grotesk);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  background-color: #0b1613;
+  color: #eaf2ef;
+}
+
+body::selection,
+*::selection {
+  background: #33d6a6;
+  color: #04150f;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1613;
+}
+::-webkit-scrollbar-thumb {
+  background: #22403a;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33d6a6;
+}
+
+.bg-noise {
+  background-image: radial-gradient(circle at 15% 10%, rgba(51, 214, 166, 0.06), transparent 40%),
+    radial-gradient(circle at 85% 60%, rgba(245, 166, 91, 0.05), transparent 40%);
+}
+
+.chip {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 7px 13px;
+  border-radius: 7px;
+  background: #101f1b;
+  border: 1px solid #1a2e28;
+  color: #eaf2ef;
+  white-space: nowrap;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 5px 11px;
+  border-radius: 20px;
+  border: 1px solid #22403a;
+  color: #8fa79e;
+  white-space: nowrap;
+}
